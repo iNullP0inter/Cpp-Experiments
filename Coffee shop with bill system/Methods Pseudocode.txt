@@ -1,0 +1,38 @@
+
+Function displayCatalog()
+-print menu title
+-print items 1 to 5 with names and prices
+-print "0. Finish order"
+-print end line
+End function
+
+
+Function calculateChange(total, paid)
+-return paid - total
+End function
+
+
+Function applyDiscount(subtotal, isMember)
+-if NOT isMember then 
+-return subtotal
+End if
+
+-discountAmount = subtotal * 0.10
+-afterDiscount = subtotal - discountAmount
+-return afterDiscount
+End function
+
+
+Function printReceipt (receiptItems, subtotal, discountAmount, tax, total, paid, change)
+-print receipt title
+-print receiptItems
+-print starting line
+-print "Subtotal: " + subtotal + " SAR"
+-print "Discount: " + discountAmount + " SAR"
+-print "Tax:      " + tax + " SAR"
+-print "TOTAL:    " + total + " SAR"
+-print "Paid:     " + paid + " SAR"
+-print "Change:   " + change + " SAR"
+-print ending line
+-print "Visit again!"
+End function
